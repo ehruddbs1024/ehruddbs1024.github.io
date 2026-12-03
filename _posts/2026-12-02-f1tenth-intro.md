@@ -5,7 +5,7 @@ categories: [snu_zero, F1TENTH]
 tags: [f1tenth, autonomous-racing]
 image:
   path: /assets/img/posts/f1tenth/f1tenth-overview.svg
-  alt: 귀여운 F1TENTH 차량과 인지 → 판단 → 제어 흐름
+  alt: LiDAR와 컴퓨터를 얹은 F1TENTH 차량 옆모습
 ---
 
 자율주행 동아리 ZERO의 목표 중 하나는 **F1TENTH**, 그중에서도 **RoboRacer 대회 출전**입니다. 앞으로 이 카테고리에 F1TENTH를 준비하면서 공부한 것과 만든 것을 기록하려고 합니다. 첫 글에서는 F1TENTH가 무엇인지 정리해 보겠습니다.
